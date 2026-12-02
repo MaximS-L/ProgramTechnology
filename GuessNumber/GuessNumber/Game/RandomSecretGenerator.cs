@@ -2,11 +2,6 @@ using System;
 
 namespace GuessNumber
 {
-    public interface ISecretGenerator
-    {
-        int Generate(int min, int max);
-    }
-
     public class RandomSecretGenerator : ISecretGenerator
     {
         private readonly Random _random = new Random();

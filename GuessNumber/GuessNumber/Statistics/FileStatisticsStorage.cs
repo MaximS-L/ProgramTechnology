@@ -3,11 +3,6 @@ using System.IO;
 
 namespace GuessNumber
 {
-    public interface IStatisticsStorage
-    {
-        void Save(Statistics statistics);
-    }
-
     public class FileStatisticsStorage : IStatisticsStorage
     {
         private readonly string _path;

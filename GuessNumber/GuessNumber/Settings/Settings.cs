@@ -16,7 +16,3 @@ public class Settings
     }
 }
 
-public interface IDifficultyProvider
-{
-    List<Settings> GetAll();
-}

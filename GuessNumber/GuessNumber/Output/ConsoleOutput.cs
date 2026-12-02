@@ -2,11 +2,6 @@ using System;
 
 namespace GuessNumber
 {
-    public interface IOutput
-    {
-        void WriteLine(string text);
-    }
-
     public class ConsoleOutput : IOutput
     {
         public void WriteLine(string text)
